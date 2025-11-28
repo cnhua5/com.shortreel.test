@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.zhpan.bannerview.BannerViewPager xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/banner"
+    android:layout_width="match_parent"
+    android:layout_height="330dp"
+    android:layout_marginTop="10dp"
+    android:layout_marginBottom="10dp"
+    app:bvp_indicator_visibility="gone"
+    app:bvp_interval="5000"
+    app:bvp_page_style="multi_page"
+    app:bvp_round_corner="10dp"
+    app:bvp_scroll_duration="700"/>

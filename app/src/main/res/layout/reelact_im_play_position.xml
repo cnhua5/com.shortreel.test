@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/card_view"
+    android:layout_width="match_parent"
+    android:layout_height="48dp"
+    app:cardBackgroundColor="@color/reelact_select_color_2"
+    app:cardCornerRadius="4dp"
+    app:cardElevation="0dp">
+    <TextView
+        android:textSize="15dp"
+        android:layout_gravity="center"
+        android:id="@+id/tv_position"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/img_play_status"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="5dp"
+        app:lottie_autoPlay="true"
+        app:lottie_colorFilter="@color/color_EA4867_reelact"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/reelact_d_reelact_playing"/>
+</androidx.cardview.widget.CardView>

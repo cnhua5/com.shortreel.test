@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.shortreel.base.util.view.shap.MultiShapeText xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:textSize="12dp"
+    android:textColor="@color/color_616166_reelact"
+    android:id="@+id/tv_tag"
+    android:paddingLeft="5dp"
+    android:paddingTop="7dp"
+    android:paddingRight="5dp"
+    android:paddingBottom="7dp"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    app:view_bg="@color/color_F5F5F5_reelact"
+    app:view_radius="2dp"/>

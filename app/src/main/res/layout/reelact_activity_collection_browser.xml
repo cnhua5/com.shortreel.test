@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/white_reelact_"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <View
+        android:id="@+id/view_status_bar"
+        android:layout_width="0dp"
+        android:layout_height="10dp"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+    <ImageView
+        android:id="@+id/img_back"
+        android:layout_width="56dp"
+        android:layout_height="50dp"
+        android:src="@drawable/reelact_ic_back"
+        android:scaleType="centerInside"
+        android:tint="@color/color_222226_reelact"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/view_status_bar"/>
+    <TextView
+        android:textSize="19dp"
+        android:textStyle="bold"
+        android:textColor="@color/color_222226_reelact"
+        android:id="@+id/tv_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/reelact_title_my_like"
+        app:layout_constraintBottom_toBottomOf="@+id/img_back"
+        app:layout_constraintLeft_toRightOf="@+id/img_back"
+        app:layout_constraintTop_toTopOf="@+id/img_back"/>
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rcv_favorites"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_marginLeft="@dimen/reelact_margin_normal"
+        android:layout_marginRight="@dimen/reelact_margin_normal"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/img_back"
+        app:spanCount="3"/>
+</androidx.constraintlayout.widget.ConstraintLayout>

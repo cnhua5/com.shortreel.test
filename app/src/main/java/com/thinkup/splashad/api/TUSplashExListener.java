@@ -1,0 +1,12 @@
+package com.thinkup.splashad.api;
+
+import android.content.Context;
+import com.thinkup.core.api.TUAdInfo;
+import com.thinkup.core.api.TUNetworkConfirmInfo;
+
+/* loaded from: classes7.dex */
+public interface TUSplashExListener extends TUSplashAdListener {
+    void onDeeplinkCallback(TUAdInfo tUAdInfo, boolean z);
+
+    void onDownloadConfirm(Context context, TUAdInfo tUAdInfo, TUNetworkConfirmInfo tUNetworkConfirmInfo);
+}

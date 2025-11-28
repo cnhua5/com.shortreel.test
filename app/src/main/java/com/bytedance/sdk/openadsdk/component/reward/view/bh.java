@@ -1,0 +1,113 @@
+package com.bytedance.sdk.openadsdk.component.reward.view;
+
+import android.content.Context;
+import android.graphics.Color;
+import android.view.View;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.RelativeLayout;
+import androidx.core.view.ViewCompat;
+import com.bytedance.sdk.openadsdk.core.model.jz;
+import com.bytedance.sdk.openadsdk.core.widget.PAGLogoView;
+import com.bytedance.sdk.openadsdk.core.widget.rmu;
+import com.bytedance.sdk.openadsdk.utils.wc;
+import com.bytedance.sdk.openadsdk.utils.xdg;
+
+/* loaded from: classes4.dex */
+public class bh {
+    public static void fxn(FrameLayout frameLayout, jz jzVar) {
+        Context context = frameLayout.getContext();
+        com.bytedance.sdk.openadsdk.core.bh.sg sgVar = new com.bytedance.sdk.openadsdk.core.bh.sg(context);
+        sgVar.setId(xdg.jz);
+        sgVar.setBackgroundColor(Color.parseColor("#F8F8F8"));
+        frameLayout.addView(sgVar, new FrameLayout.LayoutParams(-1, -1));
+        View mvpVar = new com.bytedance.sdk.openadsdk.common.mvp(context);
+        mvpVar.setId(xdg.bx);
+        sgVar.addView(mvpVar, new RelativeLayout.LayoutParams(-1, -1));
+        com.bytedance.sdk.openadsdk.core.bh.rb rbVar = new com.bytedance.sdk.openadsdk.core.bh.rb(context);
+        rbVar.setId(xdg.uhw);
+        rbVar.setOrientation(1);
+        rbVar.setVisibility(8);
+        rbVar.setGravity(1);
+        rbVar.setId(xdg.ij);
+        RelativeLayout.LayoutParams layoutParams = new RelativeLayout.LayoutParams(-1, -2);
+        layoutParams.addRule(13);
+        sgVar.addView(rbVar, layoutParams);
+        rmu rmuVar = new rmu(context);
+        rmuVar.setId(xdg.mve);
+        rbVar.addView(rmuVar, new LinearLayout.LayoutParams(wc.kg(context, 80.0f), wc.kg(context, 80.0f)));
+        com.bytedance.sdk.openadsdk.core.bh.tw twVar = new com.bytedance.sdk.openadsdk.core.bh.tw(context);
+        twVar.setId(xdg.zn);
+        twVar.setTextColor(Color.parseColor("#161823"));
+        twVar.setTextSize(2, 24.0f);
+        LinearLayout.LayoutParams layoutParams2 = new LinearLayout.LayoutParams(-2, -2);
+        layoutParams2.topMargin = wc.kg(context, 12.0f);
+        rbVar.addView(twVar, layoutParams2);
+        com.bytedance.sdk.openadsdk.core.bh.tw twVar2 = new com.bytedance.sdk.openadsdk.core.bh.tw(context);
+        twVar2.setId(xdg.ggo);
+        twVar2.setGravity(17);
+        twVar2.setTextColor(Color.parseColor("#80161823"));
+        twVar2.setTextSize(2, 16.0f);
+        twVar2.setTextAlignment(4);
+        LinearLayout.LayoutParams layoutParams3 = new LinearLayout.LayoutParams(-2, -2);
+        int iKg = wc.kg(context, 60.0f);
+        layoutParams3.leftMargin = iKg;
+        layoutParams3.rightMargin = iKg;
+        layoutParams3.setMarginStart(iKg);
+        layoutParams3.setMarginEnd(layoutParams3.rightMargin);
+        layoutParams3.topMargin = wc.kg(context, 8.0f);
+        rbVar.addView(twVar2, layoutParams3);
+        com.bytedance.sdk.openadsdk.core.bh.tw twVar3 = new com.bytedance.sdk.openadsdk.core.bh.tw(context);
+        twVar3.setId(xdg.ax);
+        twVar3.setGravity(17);
+        twVar3.setTextColor(-1);
+        twVar3.setText(com.bytedance.sdk.component.utils.jz.fxn(context, "tt_video_mobile_go_detail"));
+        twVar3.setBackground(com.bytedance.sdk.openadsdk.utils.dgx.fxn(context, "tt_reward_video_download_btn_bg"));
+        LinearLayout.LayoutParams layoutParams4 = new LinearLayout.LayoutParams(wc.kg(context, 255.0f), wc.kg(context, 44.0f));
+        layoutParams4.topMargin = wc.kg(context, 32.0f);
+        rbVar.addView(twVar3, layoutParams4);
+        com.bytedance.sdk.openadsdk.core.bh.tw twVar4 = new com.bytedance.sdk.openadsdk.core.bh.tw(context);
+        twVar4.setId(xdg.ke);
+        twVar4.setGravity(17);
+        twVar4.setTextColor(ViewCompat.MEASURED_STATE_MASK);
+        twVar4.setText("Sorry,this AD fails to load...");
+        twVar4.setVisibility(8);
+        twVar4.setGravity(1);
+        RelativeLayout.LayoutParams layoutParams5 = new RelativeLayout.LayoutParams(-1, -2);
+        layoutParams5.addRule(13);
+        sgVar.addView(twVar4, layoutParams5);
+        View viewCreatePAGLogoViewByMaterial = PAGLogoView.createPAGLogoViewByMaterial(context, jzVar);
+        viewCreatePAGLogoViewByMaterial.setId(xdg.ci);
+        RelativeLayout.LayoutParams layoutParams6 = new RelativeLayout.LayoutParams(-2, wc.kg(context, 14.0f));
+        layoutParams6.addRule(12);
+        int iKg2 = wc.kg(context, 16.0f);
+        layoutParams6.leftMargin = iKg2;
+        layoutParams6.setMarginStart(iKg2);
+        layoutParams6.bottomMargin = wc.kg(context, 20.0f);
+        sgVar.addView(viewCreatePAGLogoViewByMaterial, layoutParams6);
+    }
+
+    public static void fxn(FrameLayout frameLayout) {
+        Context context = frameLayout.getContext();
+        View rbVar = new rb(context);
+        rbVar.setId(xdg.mvp);
+        rbVar.setVisibility(8);
+        FrameLayout.LayoutParams layoutParams = new FrameLayout.LayoutParams(-1, -2);
+        layoutParams.gravity = 80;
+        frameLayout.addView(rbVar, layoutParams);
+        View rbVar2 = new com.bytedance.sdk.openadsdk.core.bh.rb(context);
+        rbVar2.setId(xdg.rlu);
+        rbVar2.setVisibility(8);
+        frameLayout.addView(rbVar2, new FrameLayout.LayoutParams(-1, -1));
+        View bhVar = new com.bytedance.sdk.component.jq.bh(context, true);
+        bhVar.setLayerType(2, null);
+        bhVar.setVisibility(4);
+        bhVar.setId(xdg.zu);
+        frameLayout.addView(bhVar, new FrameLayout.LayoutParams(-1, -1));
+        View frameLayout2 = new FrameLayout(context);
+        frameLayout2.setId(xdg.ckl);
+        frameLayout2.setVisibility(4);
+        frameLayout.addView(frameLayout2, new FrameLayout.LayoutParams(-1, -1));
+        frameLayout.addView(new RFEndCardBackUpLayout(context), new FrameLayout.LayoutParams(-1, -1));
+    }
+}

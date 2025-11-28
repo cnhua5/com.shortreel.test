@@ -1,0 +1,6 @@
+package p225o0oOOo0oOO;
+
+/* renamed from: o0oOOʙo0oOOήʙ.oOooOęoOooOၑę, reason: invalid class name and case insensitive filesystem */
+/* loaded from: classes5.dex */
+public abstract class AbstractC6424oOooOoOooO {
+}

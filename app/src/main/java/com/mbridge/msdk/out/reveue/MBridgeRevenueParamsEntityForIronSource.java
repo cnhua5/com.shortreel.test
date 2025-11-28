@@ -1,0 +1,45 @@
+package com.mbridge.msdk.out.reveue;
+
+import android.text.TextUtils;
+import com.alex.AlexMaxConst;
+import com.google.android.gms.ads.OutOfContextTestingActivity;
+import com.thinkup.core.common.mn;
+import org.json.JSONException;
+import org.json.JSONObject;
+
+/* loaded from: classes6.dex */
+public class MBridgeRevenueParamsEntityForIronSource extends MBridgeRevenueParamsEntity {
+    public MBridgeRevenueParamsEntityForIronSource(String str, String str2) throws JSONException {
+        super(str, str2);
+        setMediationName("IronSource");
+    }
+
+    @Override // com.mbridge.msdk.out.reveue.MBridgeRevenueParamsEntity
+    public void setDspInfo(String str, String str2) throws JSONException {
+        super.setDspInfo(str, str2);
+    }
+
+    public void setIronSourceImpressionDataString(String str, String str2) throws JSONException {
+        if (!TextUtils.isEmpty(str)) {
+            setMediationUnitId(str);
+        }
+        if (TextUtils.isEmpty(str2)) {
+            return;
+        }
+        String str3 = "{" + str2 + "}";
+        try {
+            setSourceData(str3, str3);
+            JSONObject jSONObject = new JSONObject(str3);
+            setNetworkName(jSONObject.optString("adNetwork", ""));
+            JSONObject jSONObject2 = new JSONObject();
+            jSONObject2.put("instanceName", jSONObject.optString("instanceName", ""));
+            jSONObject2.put("instanceId", jSONObject.optString("instanceId", ""));
+            setNetworkInfo(jSONObject2);
+            setAdType(jSONObject.optString(OutOfContextTestingActivity.AD_UNIT_KEY, ""));
+            setRevenue(jSONObject.optString(AlexMaxConst.KEY_REVENUE, ""));
+            setPrecision(jSONObject.optString(mn.mnm, ""));
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+}

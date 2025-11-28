@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+    <stroke
+        android:width="2dp"
+        android:color="#ffffcb2d"/>
+    <gradient
+        android:startColor="#fffefbcd"
+        android:endColor="#fffddf85"
+        android:useLevel="true"
+        android:angle="180"
+        android:type="linear"/>
+    <corners android:radius="25dp"/>
+    <item android:name="android:shadowColor">#fffe5e00
+    </item>
+    <item android:name="android:shadowDx">0
+    </item>
+    <item android:name="android:shadowDy">2
+    </item>
+</shape>

@@ -1,0 +1,15 @@
+package com.bytedance.boringssl.so;
+
+/* loaded from: classes3.dex */
+public final class R {
+
+    public static final class string {
+        public static int app_name = 0x7f12001f;
+
+        private string() {
+        }
+    }
+
+    private R() {
+    }
+}

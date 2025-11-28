@@ -1,0 +1,83 @@
+package com.shortreel.drama;
+
+/* loaded from: classes6.dex */
+public final class R$drawable {
+    public static int icon_feed_back = 2131231104;
+    public static int reelact__dialog_rewarded_video_btn = 2131231421;
+    public static int reelact__game_reelact2_list_button = 2131231422;
+    public static int reelact_backgroud_launch_screens = 2131231423;
+    public static int reelact_bg_tixian_rcv = 2131231424;
+    public static int reelact_bg_unlock_bt = 2131231425;
+    public static int reelact_dialog_background = 2131231426;
+    public static int reelact_dialog_rewarded_video_text = 2131231427;
+    public static int reelact_dialog_tasks_background = 2131231428;
+    public static int reelact_dialog_tasks_background_inside = 2131231429;
+    public static int reelact_dialog_tasks_background_item = 2131231430;
+    public static int reelact_dialog_tasks_progressbar_bg = 2131231431;
+    public static int reelact_drama_item_cover_gradient = 2131231432;
+    public static int reelact_drama_type_selected = 2131231433;
+    public static int reelact_edit_cursor_color = 2131231434;
+    public static int reelact_editprofile_bt_bg = 2131231435;
+    public static int reelact_float_withdraw_background = 2131231436;
+    public static int reelact_float_withdraw_background2 = 2131231437;
+    public static int reelact_float_withdraw_background4 = 2131231438;
+    public static int reelact_follow_bt_bg = 2131231439;
+    public static int reelact_followed_bt_bg = 2131231440;
+    public static int reelact_game_reelact2_task_progressbar_bg = 2131231441;
+    public static int reelact_game_task_progressbar_bg = 2131231442;
+    public static int reelact_gold_reelact2_got_background = 2131231443;
+    public static int reelact_goto_reelact2_withdraw = 2131231444;
+    public static int reelact_guaguaka_reelact2_list_item_note1 = 2131231445;
+    public static int reelact_ic_back = 2131231446;
+    public static int reelact_ic_close = 2131231447;
+    public static int reelact_ic_delete_input = 2131231448;
+    public static int reelact_ic_delete_search_history = 2131231449;
+    public static int reelact_ic_favorite = 2131231450;
+    public static int reelact_ic_favorite_normal = 2131231451;
+    public static int reelact_ic_favorite_white = 2131231452;
+    public static int reelact_ic_gou_select = 2131231453;
+    public static int reelact_ic_history = 2131231454;
+    public static int reelact_ic_language = 2131231455;
+    public static int reelact_ic_more_up = 2131231456;
+    public static int reelact_ic_no_network = 2131231457;
+    public static int reelact_ic_page_load_error = 2131231458;
+    public static int reelact_ic_play = 2131231459;
+    public static int reelact_ic_search = 2131231460;
+    public static int reelact_ic_video_all = 2131231461;
+    public static int reelact_icon_list_more = 2131231462;
+    public static int reelact_icon_welfare_gold = 2131231463;
+    public static int reelact_ig_about = 2131231464;
+    public static int reelact_ig_tab_home_normal = 2131231465;
+    public static int reelact_ig_tab_home_select = 2131231466;
+    public static int reelact_ig_tab_my_normal = 2131231467;
+    public static int reelact_ig_tab_my_select = 2131231468;
+    public static int reelact_ig_tab_video_normal = 2131231469;
+    public static int reelact_ig_tab_video_select = 2131231470;
+    public static int reelact_image_back = 2131231471;
+    public static int reelact_imessage = 2131231472;
+    public static int reelact_img_load_empty = 2131231473;
+    public static int reelact_img_search = 2131231474;
+    public static int reelact_invite = 2131231475;
+    public static int reelact_jd_bag = 2131231476;
+    public static int reelact_list_delete = 2131231477;
+    public static int reelact_loading = 2131231478;
+    public static int reelact_m_ued_phone = 2131231479;
+    public static int reelact_market_img = 2131231480;
+    public static int reelact_menu_item = 2131231481;
+    public static int reelact_microphone = 2131231482;
+    public static int reelact_microphone2 = 2131231483;
+    public static int reelact_mine_reelact2_ic_arrowflick_ = 2131231484;
+    public static int reelact_mine_reelact2_ic_edit = 2131231485;
+    public static int reelact_mine_reelact2_ic_group = 2131231486;
+    public static int reelact_mine_reelact2_ic_help = 2131231487;
+    public static int reelact_mine_reelact2_ic_input = 2131231488;
+    public static int reelact_mine_reelact2_ic_set = 2131231489;
+    public static int reelact_pg_splash_bg = 2131231490;
+    public static int reelact_progressbar_ver = 2131231491;
+    public static int select_favorite = 2131231492;
+    public static int select_favorite_2 = 2131231493;
+    public static int toast_reelact__bg = 2131231735;
+
+    private R$drawable() {
+    }
+}

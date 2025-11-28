@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/image_loading"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:scaleY="-1"
+        app:layout_constraintLeft_toLeftOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:lottie_rawRes="@raw/reelact_animate_jishiq"/>
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/img_gold"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleType="centerInside"
+        app:layout_constraintBottom_toBottomOf="@+id/image_loading"
+        app:layout_constraintLeft_toLeftOf="@+id/image_loading"
+        app:layout_constraintRight_toRightOf="@+id/image_loading"
+        app:layout_constraintTop_toTopOf="@+id/image_loading"
+        app:lottie_loop="true"
+        app:lottie_rawRes="@raw/reelact_animate_gold_baxi"/>
+    <com.shortreel.base.util.view.SuperTextView.SuperTextView
+        android:textSize="15dp"
+        android:gravity="center"
+        android:id="@+id/textView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:maxLines="1"
+        app:layout_constraintLeft_toLeftOf="@+id/image_loading"
+        app:layout_constraintRight_toRightOf="@+id/image_loading"
+        app:layout_constraintTop_toBottomOf="@+id/image_loading"
+        app:stv_text_fill_color="@color/color_FFDA54_reelact"
+        app:stv_text_stroke="true"
+        app:stv_text_stroke_color="@color/black_reelact"
+        app:stv_text_stroke_width="1dp"
+        app:textTypeface="Rubik_Medium"/>
+</merge>

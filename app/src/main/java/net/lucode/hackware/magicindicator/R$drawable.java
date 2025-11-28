@@ -1,0 +1,20 @@
+package net.lucode.hackware.magicindicator;
+
+/* loaded from: classes8.dex */
+public final class R$drawable {
+    public static int notification_action_background = 2131231328;
+    public static int notification_bg = 2131231329;
+    public static int notification_bg_low = 2131231330;
+    public static int notification_bg_low_normal = 2131231331;
+    public static int notification_bg_low_pressed = 2131231332;
+    public static int notification_bg_normal = 2131231333;
+    public static int notification_bg_normal_pressed = 2131231334;
+    public static int notification_icon_background = 2131231335;
+    public static int notification_template_icon_bg = 2131231337;
+    public static int notification_template_icon_low_bg = 2131231338;
+    public static int notification_tile_bg = 2131231339;
+    public static int notify_panel_notification_icon_bg = 2131231340;
+
+    private R$drawable() {
+    }
+}

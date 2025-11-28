@@ -1,0 +1,91 @@
+package com.zhpan.bannerview;
+
+import com.shortreel.reelact.R;
+
+/* loaded from: classes8.dex */
+public final class R$styleable {
+    public static int BannerViewPager_bvp_auto_play = 0;
+    public static int BannerViewPager_bvp_can_loop = 1;
+    public static int BannerViewPager_bvp_indicator_checked_color = 2;
+    public static int BannerViewPager_bvp_indicator_gravity = 3;
+    public static int BannerViewPager_bvp_indicator_normal_color = 4;
+    public static int BannerViewPager_bvp_indicator_radius = 5;
+    public static int BannerViewPager_bvp_indicator_slide_mode = 6;
+    public static int BannerViewPager_bvp_indicator_style = 7;
+    public static int BannerViewPager_bvp_indicator_visibility = 8;
+    public static int BannerViewPager_bvp_interval = 9;
+    public static int BannerViewPager_bvp_page_margin = 10;
+    public static int BannerViewPager_bvp_page_style = 11;
+    public static int BannerViewPager_bvp_reveal_width = 12;
+    public static int BannerViewPager_bvp_round_corner = 13;
+    public static int BannerViewPager_bvp_scroll_duration = 14;
+    public static int ColorStateListItem_alpha = 3;
+    public static int ColorStateListItem_android_alpha = 1;
+    public static int ColorStateListItem_android_color = 0;
+    public static int ColorStateListItem_android_lStar = 2;
+    public static int ColorStateListItem_lStar = 4;
+    public static int FontFamilyFont_android_font = 0;
+    public static int FontFamilyFont_android_fontStyle = 2;
+    public static int FontFamilyFont_android_fontVariationSettings = 4;
+    public static int FontFamilyFont_android_fontWeight = 1;
+    public static int FontFamilyFont_android_ttcIndex = 3;
+    public static int FontFamilyFont_font = 5;
+    public static int FontFamilyFont_fontStyle = 6;
+    public static int FontFamilyFont_fontVariationSettings = 7;
+    public static int FontFamilyFont_fontWeight = 8;
+    public static int FontFamilyFont_ttcIndex = 9;
+    public static int FontFamily_fontProviderAuthority = 0;
+    public static int FontFamily_fontProviderCerts = 1;
+    public static int FontFamily_fontProviderFallbackQuery = 2;
+    public static int FontFamily_fontProviderFetchStrategy = 3;
+    public static int FontFamily_fontProviderFetchTimeout = 4;
+    public static int FontFamily_fontProviderPackage = 5;
+    public static int FontFamily_fontProviderQuery = 6;
+    public static int FontFamily_fontProviderSystemFontFamily = 7;
+    public static int GradientColorItem_android_color = 0;
+    public static int GradientColorItem_android_offset = 1;
+    public static int GradientColor_android_centerColor = 7;
+    public static int GradientColor_android_centerX = 3;
+    public static int GradientColor_android_centerY = 4;
+    public static int GradientColor_android_endColor = 1;
+    public static int GradientColor_android_endX = 10;
+    public static int GradientColor_android_endY = 11;
+    public static int GradientColor_android_gradientRadius = 5;
+    public static int GradientColor_android_startColor = 0;
+    public static int GradientColor_android_startX = 8;
+    public static int GradientColor_android_startY = 9;
+    public static int GradientColor_android_tileMode = 6;
+    public static int GradientColor_android_type = 2;
+    public static int IndicatorView_vpi_orientation = 0;
+    public static int IndicatorView_vpi_rtl = 1;
+    public static int IndicatorView_vpi_slide_mode = 2;
+    public static int IndicatorView_vpi_slider_checked_color = 3;
+    public static int IndicatorView_vpi_slider_normal_color = 4;
+    public static int IndicatorView_vpi_slider_radius = 5;
+    public static int IndicatorView_vpi_style = 6;
+    public static int RecyclerView_android_clipToPadding = 1;
+    public static int RecyclerView_android_descendantFocusability = 2;
+    public static int RecyclerView_android_orientation = 0;
+    public static int RecyclerView_fastScrollEnabled = 3;
+    public static int RecyclerView_fastScrollHorizontalThumbDrawable = 4;
+    public static int RecyclerView_fastScrollHorizontalTrackDrawable = 5;
+    public static int RecyclerView_fastScrollVerticalThumbDrawable = 6;
+    public static int RecyclerView_fastScrollVerticalTrackDrawable = 7;
+    public static int RecyclerView_layoutManager = 8;
+    public static int RecyclerView_reverseLayout = 9;
+    public static int RecyclerView_spanCount = 10;
+    public static int RecyclerView_stackFromEnd = 11;
+    public static int ViewPager2_android_orientation;
+    public static int[] BannerViewPager = {R.attr.bvp_auto_play, R.attr.bvp_can_loop, R.attr.bvp_indicator_checked_color, R.attr.bvp_indicator_gravity, R.attr.bvp_indicator_normal_color, R.attr.bvp_indicator_radius, R.attr.bvp_indicator_slide_mode, R.attr.bvp_indicator_style, R.attr.bvp_indicator_visibility, R.attr.bvp_interval, R.attr.bvp_page_margin, R.attr.bvp_page_style, R.attr.bvp_reveal_width, R.attr.bvp_round_corner, R.attr.bvp_scroll_duration};
+    public static int[] ColorStateListItem = {android.R.attr.color, android.R.attr.alpha, android.R.attr.lStar, R.attr.alpha, R.attr.lStar};
+    public static int[] FontFamily = {R.attr.fontProviderAuthority, R.attr.fontProviderCerts, R.attr.fontProviderFallbackQuery, R.attr.fontProviderFetchStrategy, R.attr.fontProviderFetchTimeout, R.attr.fontProviderPackage, R.attr.fontProviderQuery, R.attr.fontProviderSystemFontFamily};
+    public static int[] FontFamilyFont = {android.R.attr.font, android.R.attr.fontWeight, android.R.attr.fontStyle, android.R.attr.ttcIndex, android.R.attr.fontVariationSettings, R.attr.font, R.attr.fontStyle, R.attr.fontVariationSettings, R.attr.fontWeight, R.attr.ttcIndex};
+    public static int[] GradientColor = {android.R.attr.startColor, android.R.attr.endColor, android.R.attr.type, android.R.attr.centerX, android.R.attr.centerY, android.R.attr.gradientRadius, android.R.attr.tileMode, android.R.attr.centerColor, android.R.attr.startX, android.R.attr.startY, android.R.attr.endX, android.R.attr.endY};
+    public static int[] GradientColorItem = {android.R.attr.color, android.R.attr.offset};
+    public static int[] IndicatorView = {R.attr.vpi_orientation, R.attr.vpi_rtl, R.attr.vpi_slide_mode, R.attr.vpi_slider_checked_color, R.attr.vpi_slider_normal_color, R.attr.vpi_slider_radius, R.attr.vpi_style};
+    public static int[] RecyclerView = {android.R.attr.orientation, android.R.attr.clipToPadding, android.R.attr.descendantFocusability, R.attr.fastScrollEnabled, R.attr.fastScrollHorizontalThumbDrawable, R.attr.fastScrollHorizontalTrackDrawable, R.attr.fastScrollVerticalThumbDrawable, R.attr.fastScrollVerticalTrackDrawable, R.attr.layoutManager, R.attr.reverseLayout, R.attr.spanCount, R.attr.stackFromEnd};
+    public static int[] ViewPager2 = {android.R.attr.orientation};
+
+    private R$styleable() {
+    }
+}

@@ -1,0 +1,51 @@
+package okhttp3.internal.connection;
+
+import com.unity3d.services.core.network.core.OkHttp3Client;
+import java.net.Socket;
+import kotlin.Metadata;
+import kotlin.jvm.internal.Intrinsics;
+import okio.BufferedSink;
+import okio.BufferedSource;
+import okio.Okio;
+import org.jetbrains.annotations.NotNull;
+
+@Metadata(d1 = {"\u0000\u0010\n\u0000\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0000\u001a\n\u0010\u0000\u001a\u00020\u0001*\u00020\u0002\u001a\n\u0010\u0000\u001a\u00020\u0001*\u00020\u0003¨\u0006\u0004"}, d2 = {"asBufferedSocket", "Lokhttp3/internal/connection/BufferedSocket;", "Ljava/net/Socket;", "Lokio/Socket;", OkHttp3Client.NETWORK_CLIENT_OKHTTP}, k = 2, mv = {2, 2, 0}, xi = 48)
+/* loaded from: classes8.dex */
+public final class BufferedSocketKt {
+    @NotNull
+    public static final BufferedSocket asBufferedSocket(@NotNull Socket socket) {
+        Intrinsics.checkNotNullParameter(socket, "<this>");
+        return asBufferedSocket(Okio.socket(socket));
+    }
+
+    @NotNull
+    public static final BufferedSocket asBufferedSocket(@NotNull okio.Socket socket) {
+        Intrinsics.checkNotNullParameter(socket, "<this>");
+        return new BufferedSocket(socket) { // from class: okhttp3.internal.connection.BufferedSocketKt.asBufferedSocket.1
+            private final okio.Socket delegate;
+            private final BufferedSink sink;
+            private final BufferedSource source;
+
+            {
+                this.delegate = socket;
+                this.source = Okio.buffer(socket.getSource());
+                this.sink = Okio.buffer(socket.getSink());
+            }
+
+            @Override // okio.Socket
+            public void cancel() {
+                this.delegate.cancel();
+            }
+
+            @Override // okio.Socket
+            public BufferedSink getSink() {
+                return this.sink;
+            }
+
+            @Override // okio.Socket
+            public BufferedSource getSource() {
+                return this.source;
+            }
+        };
+    }
+}

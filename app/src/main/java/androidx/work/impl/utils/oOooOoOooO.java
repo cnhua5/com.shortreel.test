@@ -1,0 +1,12 @@
+package androidx.work.impl.utils;
+
+import android.app.ApplicationExitInfo;
+
+/* renamed from: androidx.work.impl.utils.oOooOęoOooOၑę, reason: invalid class name */
+/* loaded from: classes3.dex */
+public final /* synthetic */ class oOooOoOooO {
+    /* renamed from: oOooOęoOooOၑę, reason: contains not printable characters */
+    public static /* bridge */ /* synthetic */ ApplicationExitInfo m5851oOooOoOooO(Object obj) {
+        return (ApplicationExitInfo) obj;
+    }
+}

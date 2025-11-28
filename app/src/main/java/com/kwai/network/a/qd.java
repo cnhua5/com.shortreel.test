@@ -1,0 +1,8 @@
+package com.kwai.network.a;
+
+import android.graphics.Bitmap;
+
+/* loaded from: classes6.dex */
+public interface qd {
+    Bitmap a(xd xdVar);
+}
